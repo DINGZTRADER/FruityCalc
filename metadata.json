@@ -1,0 +1,5 @@
+{
+  "name": "FruityCalc",
+  "description": "A fun, educational calculator that visualizes numbers with fruit on a chalkboard.",
+  "requestFramePermissions": []
+}
